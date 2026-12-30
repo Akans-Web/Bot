@@ -55,7 +55,7 @@
       — pura site automatically update ho jaayega.
 ================================================================= */
 
-@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Inter:wght@400;500;600;700;800&family=Anton&display=swap');
 
 :root{
   --ink:#181428;      /* main text */
@@ -212,6 +212,7 @@ button{ font-family:inherit; }
 }
 .igp.igp-in svg{ animation:igpIn .6s ease backwards; }
 @media (prefers-reduced-motion:reduce){ .igp.igp-in svg{ animation:none; } }
+.trending-card .tc-igp{ width:100%; aspect-ratio:3/4; height:auto; border-radius:10px; background:var(--line); margin-bottom:8px; }
 .card-text{ flex:1; min-width:0; }
 
 /* ---------------- TIER BADGES (under image) ---------------- */
@@ -1331,7 +1332,7 @@ function toggleTierGroup(id) {
   <div class="bundle-card">
     <div class="card-top">
       <div class="card-img-wrap">
-        <img src="image/ig13.jpg" class="card-img" alt="P. Ind Story Views">
+        <div class="card-img igp" data-poster="story-3" role="img" aria-label="P. Ind Story Views"></div>
         <div class="tier-badge tier-professional">👑 Professional</div>
       </div>
       <div class="card-text">
@@ -1373,28 +1374,28 @@ function toggleTierGroup(id) {
 <div class="trending-scroll">
 
   <div class="trending-card">
-    <img src="image/ig14.jpg" alt="Instagram Shares">
+    <div class="igp tc-igp" data-poster="shares-3" role="img" aria-label="Instagram Shares"></div>
     <h4>Instagram Shares</h4>
     <p class="t-price">₹19 Only</p>
     <button class="t-buy-btn" id="buy-cat" onclick="openBuyModal('cat')">Buy Now</button>
   </div>
 
   <div class="trending-card">
-    <img src="image/ig15.jpg" alt="Instagram Reach Impression">
+    <div class="igp tc-igp" data-poster="reach-3" role="img" aria-label="Instagram Reach Impression"></div>
     <h4>Instagram Reach Impression</h4>
     <p class="t-price">₹10 Only</p>
     <button class="t-buy-btn" id="buy-womangym" onclick="openBuyModal('womangym')">Buy Now</button>
   </div>
 
   <div class="trending-card">
-    <img src="image/ig16.jpg" alt="Instagram Repost">
+    <div class="igp tc-igp" data-poster="repost-3" role="img" aria-label="Instagram Repost"></div>
     <h4>Instagram Repost</h4>
     <p class="t-price">₹99 Only</p>
     <button class="t-buy-btn" id="buy-sanatani" onclick="openBuyModal('sanatani')">Buy Now</button>
   </div>
 
   <div class="trending-card">
-    <img src="image/ig17.jpg" alt="Instagram Channel Member">
+    <div class="igp tc-igp" data-poster="channel-3" role="img" aria-label="Instagram Channel Member"></div>
     <h4>Instagram Channel Member</h4>
     <p class="t-price">₹169 Only</p>
     <button class="t-buy-btn" id="buy-stock" onclick="openBuyModal('stock')">Buy Now</button>
